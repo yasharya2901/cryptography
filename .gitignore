@@ -8,3 +8,5 @@ ciphertext.enc
 
 /file-encryption/data.txt
 /file-encryption/data_decrypted.txt
+
+*.pem
